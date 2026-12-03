@@ -1,11 +1,22 @@
-##  **`AI/ML ENGINEER | DATA SCIENTIST | OPEN-SOURCE CONTRIBUTOR`** 🕊️
+<h2 align="center"><b><code>AI/ML ENGINEER | DATA SCIENTIST | OPEN-SOURCE CONTRIBUTOR</code></b> 🕊️</h2>
+
+<p align="center">
+  // ════════════════════════════════════ //
+</p>
+
+
+<h3 align="center">🌿 𝑯𝒆𝒍𝒍𝒐... I’m 𝔸𝔸ℝ𝕐𝔸ℕ 𝕊ℍ𝔼𝕃𝔸ℝ 🌿</h3>
+
+<p align="center">
+  <i><b>I'm</b></i> currently pursuing my <b>B.Tech</b> in Computer Science with a focus on 𝗔𝗜/𝗠𝗟. <i><b>I'm</b></i> passionate about open‑source contributions and see them as a way to learn, share, and grow with the community. My goal is to become an AI/ML Engineer and Data Scientist, and right now I’m fully immersed in my 𝕷𝖊𝖆𝖗𝖓𝖎𝖓𝖌 𝕮𝖚𝖗𝖛𝖊 — Learning New Skills, Creating New projects, and contributing to Open‑Source ecosystems to sharpen my Skills. Beyond code, I’m a passionate reader of 𝓝𝓸𝓿𝓮𝓵𝓼 and 𝓑𝓸𝓸𝓴𝓼, and I love the process of learning and implementing new 𝕀𝕕𝕖𝕒𝕤. For me, Curiosity and Creativity go hand in hand, whether it’s in reading stories or writing code, and that’s what drives me FFForward...
+</p>
+
+
+<p align="center">
+  // ════════════════════════════════════ //
+</p>
 
 ---
-
-🌿 𝑯𝒆𝒍𝒍𝒐 🌿... I’m 𝔸𝔸ℝ𝕐𝔸ℕ 𝕊ℍ𝔼𝕃𝔸ℝ, currently pursuing my B.Tech in Computer Science with a focus on 𝗔𝗜/𝗠𝗟. I’m passionate about open‑source contributions and see them as a way to learn, share, and grow with the community. My goal is to become an AI/ML Engineer and Data Scientist, and right now I’m fully immersed in my 𝕷𝖊𝖆𝖗𝖓𝖎𝖓𝖌 𝕮𝖚𝖗𝖛𝖊 — exploring Machine Learning and Deep Learning, experimenting with projects, and contributing to Open‑Source ecosystems to sharpen my Skills. Beyond code, I’m a passionate reader of 𝓝𝓸𝓿𝓮𝓵𝓼 and 𝓑𝓸𝓸𝓴𝓼, and I love the process of learning and implementing new 𝕀𝕕𝕖𝕒𝕤. For me, Curiosity and Creativity go hand in hand, whether it’s in reading stories or writing code, and that’s what drives me FFForward..
-
----
-
  
 ### **`Languages and Skills`**
 
@@ -47,8 +58,9 @@
 [![HoloViz](https://img.shields.io/badge/HoloViz-E0FFC2?style=for-the-badge&logoColor=000000&color=E0FFC2)](https://holoviz.org/)
 [![SymPy](https://img.shields.io/badge/SymPy-890149?style=for-the-badge&color=890149)](https://www.sympy.org/)
 
----
----
+<p align="center">
+  ────────── ✦ ──────────
+</p>
 
 ## **`FEATURED PROJECTS`** 🛠️
 
@@ -60,8 +72,9 @@
   🎨 A UI/UX Design Repo where I upload Top Tier UI Designs build Using Prompt Engineering, Do checkout some Designs, Maybe u can use them for your next Project.
 
   
----
----
+<p align="center">
+  ────────── ✦ ──────────
+</p>
 
 
 ## **`OPEN-SOURCE CONTRIBUTIONS`** 🌿
