@@ -100,7 +100,7 @@ Tap any button below to explore the official website of the respective open‑so
 
 ---
 
-### ✍️ I write blogs on tech, AI/ML, and open-source — **[Read them on Medium ↗](https://medium.com/@aaryan.r.shelar5418)**
+### ✍🏻 I write blogs on tech, AI/ML, and open-source — **[Read them on Medium ↗](https://medium.com/@aaryan.r.shelar5418)**
 
 ### 🤝 Let's Connect
 * 🔗 **[LinkedIn](https://linkedin.com)** — Let's network and chat
