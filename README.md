@@ -1,8 +1,6 @@
 <h2 align="center"><b><code>AI/ML ENGINEER | DATA SCIENTIST | OPEN-SOURCE CONTRIBUTOR</code></b> 🕊️</h2>
 
-<p align="center">
-  // ════════════════════════════════════ //
-</p>
+
 
 
 <h3 align="center">🌿 𝑯𝒆𝒍𝒍𝒐... I’m 𝔸𝔸ℝ𝕐𝔸ℕ 𝕊ℍ𝔼𝕃𝔸ℝ 🌿</h3>
@@ -96,6 +94,18 @@ Tap any button below to explore the official website of the respective open‑so
 
 </div>
 
+<p align="center">
+  ────────── ✦ ──────────
+</p>
+
+---
+
+### ✍️ I write blogs on tech, AI/ML, and open-source — **[Read them on Medium ↗](https://medium.com/@aaryan.r.shelar5418)**
+
+### 🤝 Let's Connect
+* 🔗 **[LinkedIn](https://linkedin.com)** — Let's network and chat
+* 📩 **[Email](mailto:aaryan.r.shelar5418@gmail.com)** — Drop a message anytime
+
 
 ---
 ---
@@ -116,4 +126,3 @@ Tap any button below to explore the official website of the respective open‑so
 ---
 ---
 
-## MORE WORK IN PROGRESS
