@@ -37,6 +37,7 @@
 
 ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-FFFFF0?style=flat&logo=visualstudiocode&logoColor=000000)
 ![Codex](https://img.shields.io/badge/Codex-FFFFF0?style=flat&logo=openai&logoColor=000000)
+![Qoder](https://img.shields.io/badge/Qoder-FFFFF0?style=flat&logo=stitcher&logoColor=000000)
 ![Claude](https://img.shields.io/badge/Claude-FFFFF0?style=flat&logo=anthropic&logoColor=000000)
 ![Stitch](https://img.shields.io/badge/Stitch-FFFFF0?style=flat&logo=stitcher&logoColor=000000)
 
@@ -55,6 +56,7 @@
 [![FURY](https://img.shields.io/badge/FURY-D2042D?style=for-the-badge&logoColor=FFFFFF)](https://fury.gl/latest/index.html)
 [![HoloViz](https://img.shields.io/badge/HoloViz-E0FFC2?style=for-the-badge&logoColor=000000&color=E0FFC2)](https://holoviz.org/)
 [![SymPy](https://img.shields.io/badge/SymPy-890149?style=for-the-badge&color=890149)](https://www.sympy.org/)
+[![Bokeh](https://img.shields.io/badge/Bokeh-FF671F?style=for-the-badge&logoColor=FFFFFF&color=FF671F)](https://bokeh.org)
 
 <p align="center">
   ────────── ✦ ──────────
