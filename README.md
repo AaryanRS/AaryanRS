@@ -92,7 +92,7 @@ Tap any button below to explore the official website of the respective open‑so
 [![Holoviz](https://img.shields.io/badge/Holoviz-F8F8FF?style=for-the-badge)](https://holoviz.org/)
 [![Bokeh](https://img.shields.io/badge/Bokeh-90EE90?style=for-the-badge)](https://bokeh.org/)
 
-`6 PR's Merged` & `5 Issues Solved`
+`7 PR's Merged` & `5 Issues Solved`
 
 </div>
 
