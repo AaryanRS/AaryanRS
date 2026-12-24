@@ -7,21 +7,17 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/AaryanRS">
-    <img src="https://img.shields.io/badge/PORTFOLIO-17130F?style=for-the-badge&logo=github&logoColor=F6E6C8" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/theaaryanshelar">
-    <img src="https://img.shields.io/badge/LINKEDIN-17130F?style=for-the-badge&logo=linkedin&logoColor=F6E6C8" alt="LinkedIn" />
-  </a>
-  <a href="mailto:aaryan.r.shelar5418@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-17130F?style=for-the-badge&logo=gmail&logoColor=F6E6C8" alt="Email" />
-  </a>
-  <a href="https://medium.com/@aaryan.r.shelar5418">
-    <img src="https://img.shields.io/badge/BLOG-17130F?style=for-the-badge&logo=medium&logoColor=F6E6C8" alt="Blog" />
-  </a>
-  <a href="./assets/resume.pdf">
-    <img src="https://img.shields.io/badge/RESUME-17130F?style=for-the-badge&logoColor=F6E6C8" alt="Resume" />
-  </a>
+
+<a href="https://github.com/AaryanRS"><kbd>◉ &nbsp; PORTFOLIO &nbsp; ↗</kbd></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/theaaryanshelar"><kbd>in &nbsp; LINKEDIN &nbsp; ↗</kbd></a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:aaryan.r.shelar5418@gmail.com"><kbd>✉ &nbsp; EMAIL &nbsp; ↗</kbd></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://medium.com/@aaryan.r.shelar5418"><kbd>◈ &nbsp; BLOG &nbsp; ↗</kbd></a>
+&nbsp;&nbsp;&nbsp;
+<a href="./assets/resume.pdf"><kbd>▣ &nbsp; RESUME &nbsp; ↗</kbd></a>
+
 </div>
 
 <p align="center">
