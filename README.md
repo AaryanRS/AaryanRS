@@ -1,28 +1,26 @@
-<!-- Dynamic day/night banner -->
 <div align="center">
   <img
-    src="./assets/current-banner.webp"
+    src="./assets/profile-banner.png"
     alt="Aaryan Shelar — AI/ML Student, NIAT 2029 and Open Source Contributor"
     width="100%"
   />
 </div>
 
-<!-- Real clickable navigation -->
 <div align="center">
   <a href="https://github.com/AaryanRS">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0B1F33?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-17130F?style=for-the-badge&logo=github&logoColor=F6E6C8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/theaaryanshelar">
-    <img src="https://img.shields.io/badge/LINKEDIN-0B1F33?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-17130F?style=for-the-badge&logo=linkedin&logoColor=F6E6C8" alt="LinkedIn" />
   </a>
   <a href="mailto:aaryan.r.shelar5418@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0B1F33?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-17130F?style=for-the-badge&logo=gmail&logoColor=F6E6C8" alt="Email" />
   </a>
   <a href="https://medium.com/@aaryan.r.shelar5418">
-    <img src="https://img.shields.io/badge/BLOG-0B1F33?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Blog" />
+    <img src="https://img.shields.io/badge/BLOG-17130F?style=for-the-badge&logo=medium&logoColor=F6E6C8" alt="Blog" />
   </a>
-  <a href="./assets/banners/aaryan_resume.pdf">
-    <img src="https://img.shields.io/badge/RESUME-0B1F33?style=for-the-badge&logoColor=FFFFFF" alt="Resume" />
+  <a href="./assets/resume.pdf">
+    <img src="https://img.shields.io/badge/RESUME-17130F?style=for-the-badge&logoColor=F6E6C8" alt="Resume" />
   </a>
 </div>
 
