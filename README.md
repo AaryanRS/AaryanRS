@@ -1,10 +1,34 @@
-<h2 align="center"><b><code>AI/ML ENGINEER | DATA SCIENTIST | OPEN-SOURCE CONTRIBUTOR</code></b> 🕊️</h2>
+<!-- Dynamic day/night banner -->
+<div align="center">
+  <img
+    src="./assets/current-banner.webp"
+    alt="Aaryan Shelar — AI/ML Student, NIAT 2029 and Open Source Contributor"
+    width="100%"
+  />
+</div>
 
+<!-- Real clickable navigation -->
+<div align="center">
+  <a href="https://github.com/AaryanRS">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0B1F33?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/theaaryanshelar">
+    <img src="https://img.shields.io/badge/LINKEDIN-0B1F33?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aaryan.r.shelar5418@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0B1F33?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
+  </a>
+  <a href="https://medium.com/@aaryan.r.shelar5418">
+    <img src="https://img.shields.io/badge/BLOG-0B1F33?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Blog" />
+  </a>
+  <a href="./assets/banners/aaryan_resume.pdf">
+    <img src="https://img.shields.io/badge/RESUME-0B1F33?style=for-the-badge&logoColor=FFFFFF" alt="Resume" />
+  </a>
+</div>
 
-
-
-<h3 align="center">🌿 𝑯𝒆𝒍𝒍𝒐... I’m 𝔸𝔸ℝ𝕐𝔸ℕ 𝕊ℍ𝔼𝕃𝔸ℝ 🌿</h3>
-
+<p align="center">
+  ────────── ✦ ──────────
+</p>
 <p align="center">
   <i><b>I'm</b></i> currently pursuing my <b>B.Tech</b> in Computer Science with a focus on 𝗔𝗜/𝗠𝗟. <i><b>I'm</b></i> passionate about open‑source contributions and see them as a way to learn, share, and grow with the community. My goal is to become an AI/ML Engineer and Data Scientist, and right now I’m fully immersed in my 𝕷𝖊𝖆𝖗𝖓𝖎𝖓𝖌 𝕮𝖚𝖗𝖛𝖊 — Learning New Skills, Creating New projects, and contributing to Open‑Source ecosystems to sharpen my Skills. Beyond code, I’m a passionate reader of 𝓝𝓸𝓿𝓮𝓵𝓼 and 𝓑𝓸𝓸𝓴𝓼, and I love the process of learning and implementing new 𝕀𝕕𝕖𝕒𝕤. For me, Curiosity and Creativity go hand in hand, whether it’s in reading stories or writing code, and that’s what drives me FFForward...
 </p>
