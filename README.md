@@ -20,7 +20,6 @@
 
 </div>
 
-https://github.com/user-attachments/assets/32700a2f-65ad-4c76-9747-c27995e27ebc
 
 <p align="center">
   <i><b>I'm</b></i> currently pursuing my <b>B.Tech</b> in Computer Science with a focus on 𝗔𝗜/𝗠𝗟. <i><b>I'm</b></i> passionate about open‑source contributions and see them as a way to learn, share, and grow with the community. My goal is to become an AI/ML Engineer and Data Scientist, and right now I’m fully immersed in my 𝕷𝖊𝖆𝖗𝖓𝖎𝖓𝖌 𝕮𝖚𝖗𝖛𝖊 — Learning New Skills, Creating New projects, and contributing to Open‑Source ecosystems to sharpen my Skills. Beyond code, I’m a passionate reader of 𝓝𝓸𝓿𝓮𝓵𝓼 and 𝓑𝓸𝓸𝓴𝓼, and I love the process of learning and implementing new 𝕀𝕕𝕖𝕒𝕤. For me, Curiosity and Creativity go hand in hand, whether it’s in reading stories or writing code, and that’s what drives me FFForward...
